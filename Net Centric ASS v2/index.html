@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ekanem Emmanuel - Welcome</title>
+    <!-- Link to external CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Welcome to My Digital Space</h1>
+        <p>Ekanem Emmanuel Uwemedimo</p>
+        <div class="reg-number">AK22/PHS/CSC/032</div>
+    </header>
+
+    <main>
+        <!-- Two Main Links -->
+        <div class="website-links">
+            <div class="website-card">
+                <h3>📚 Personal Portfolio</h3>
+                <p>My academic journey in Net-Centric Computing & Multimedia Tech.</p>
+                <a href="home.html" class="visit-btn">View Portfolio →</a>
+            </div>
+
+            <div class="website-card">
+                <h3>🛒 Electronics Store</h3>
+                <p>A demo retail website built with HTML, CSS & JavaScript.</p>
+                <a href="store.html" class="visit-btn">Visit Store →</a>
+            </div>
+        </div>
+
+        <!-- Comment Section -->
+        <div class="comment-section">
+            <h2>💬 Feedback & Instructions</h2>
+            <form class="comment-form" id="commentForm">
+                <label>Name:</label>
+                <input type="text" id="commenterName" placeholder="Dr. Anietie" required>
+                
+                <label>Comment:</label>
+                <textarea id="commentText" placeholder="Type instructions here..." required></textarea>
+                
+                <button type="submit" class="submit-btn">Submit Comment</button>
+            </form>
+
+            <div class="comments-display">
+                <h3>Recent Comments</h3>
+                <div id="commentsList">
+                    <p style="color:#999; font-style:italic;">No comments yet.</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Ekanem Emmanuel Uwemedimo | AK22/PHS/CSC/032</p>
+    </footer>
+
+    <script>
+        // Simple Comment System Logic
+        const form = document.getElementById('commentForm');
+        const list = document.getElementById('commentsList');
+
+        // Load comments on startup
+        window.onload = function() {
+            let comments = JSON.parse(localStorage.getItem('comments')) || [];
+            if(comments.length === 0) return;
+            
+            list.innerHTML = '';
+            comments.reverse().forEach(c => {
+                list.innerHTML += `
+                    <div class="comment-item">
+                        <div class="comment-author">${c.name}</div>
+                        <div>${c.text}</div>
+                        <div class="comment-date">${c.date}</div>
+                    </div>`;
+            });
+        };
+
+        // Save new comment
+        form.onsubmit = function(e) {
+            e.preventDefault();
+            let comments = JSON.parse(localStorage.getItem('comments')) || [];
+            
+            comments.push({
+                name: document.getElementById('commenterName').value,
+                text: document.getElementById('commentText').value,
+                date: new Date().toLocaleString()
+            });
+            
+            localStorage.setItem('comments', JSON.stringify(comments));
+            location.reload(); // Refresh to show new comment
+        };
+    </script>
+</body>
+</html>

@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me - Ekanem Emmanuel</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Page-specific styles -->
+    <style>
+        .nav-bar {
+            background-color: var(--navy);
+            padding: 1rem;
+            text-align: center;
+        }
+        .nav-bar a {
+            color: var(--white);
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+        .nav-bar a:hover, .nav-bar a.active { color: var(--mint); }
+
+        .about-container {
+            max-width: 800px;
+            margin: 2rem auto;
+            background: var(--white);
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        /* Simple Timeline Styling */
+        .timeline {
+            border-left: 3px solid var(--mint);
+            margin-left: 20px;
+            padding-left: 30px;
+            margin-top: 2rem;
+        }
+        
+        .timeline-item {
+            position: relative;
+            margin-bottom: 2rem;
+        }
+        
+        /* The dots on the timeline */
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -39px;
+            top: 5px;
+            width: 15px;
+            height: 15px;
+            background: var(--navy);
+            border-radius: 50%;
+            border: 3px solid var(--white);
+        }
+
+        .timeline-date {
+            color: var(--mint);
+            font-weight: bold;
+            font-size: 0.9rem;
+            margin-bottom: 0.3rem;
+        }
+
+        .skills-grid {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+            margin-top: 1rem;
+        }
+
+        .skill-tag {
+            background: var(--light-mint);
+            color: var(--navy);
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: bold;
+        }
+
+        .back-link { 
+            display: inline-block; 
+            margin-top: 2rem; 
+            color: var(--navy); 
+            text-decoration: none; 
+            font-weight: bold;
+        }
+        .back-link:hover { color: var(--mint); }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <div class="nav-bar">
+        <a href="home.html">Home</a>
+        <a href="about.html" class="active">About Me</a>
+        <a href="courses.html">Courses</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html">Contact</a>
+    </div>
+
+    <main>
+        <div class="about-container">
+            <h1 style="color: var(--navy); margin-bottom: 1rem;">About Me</h1>
+            <p>Hello! I'm <strong>Ekanem Emmanuel Uwemedimo</strong>, a Computer Science student with a strong interest in UI/UX design, cybersecurity, and AI automation.</p>
+            
+            <p>I'm passionate about designing intuitive digital experiences, understanding how to build secure systems, and exploring how AI can automate real-world tasks. This portfolio showcases my projects, skills, and continuous learning journey as I grow in these fields and work toward building practical, impactful technology solutions.</p>
+
+            <h2 style="color: var(--navy); margin-top: 2rem; border-bottom: 2px solid var(--mint); padding-bottom: 0.5rem;">Academic Journey</h2>
+            
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-date">2022 - Present</div>
+                    <h3>B.Sc. Computer Science</h3>
+                    <p>Currently studying at Akwa Ibom State University.</p>
+                </div>
+                
+                <div class="timeline-item">
+                    <div class="timeline-date">2022</div>
+                    <h3>UI/UX Design</h3>
+                    <p>Completed entry level program in User Interface design, mastering tools such as Figma, Adobe XD, Photoshop and Illustrator.</p>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-date">2025</div>
+                    <h3>Cyber Security</h3>
+                    <p>Completed a full 6 months program at Netisens ICT, mastering basic concepts, 8 CISSP aspects of cybersecurity.</p>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-date">2026 - Present</div>
+                    <h3>AI Automation</h3>
+                    <p>Currently studying AI automation via physical and online classes.</p>
+                </div>
+            </div>
+
+            <h2 style="color: var(--navy); margin-top: 2rem; border-bottom: 2px solid var(--mint); padding-bottom: 0.5rem;">Technical Skills</h2>
+            <div class="skills-grid">
+                <span class="skill-tag">HTML5</span>
+                <span class="skill-tag">CSS3</span>
+                <span class="skill-tag">JavaScript</span>
+                <span class="skill-tag">Vulnerablity Scanning</span>
+                <span class="skill-tag">Python</span>
+                <span class="skill-tag">Design Prototyping</span>
+                <span class="skill-tag">Responsive Design</span>
+                <span class="skill-tag">Figma</span>
+                <span class="skill-tag">Adobe Creative Suit</span>
+            </div>
+        </div>
+
+        <a href="home.html" class="back-link">← Back to Home</a>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Ekanem Emmanuel Uwemedimo | AK22/PHS/CSC/032</p>
+    </footer>
+
+</body>
+</html>

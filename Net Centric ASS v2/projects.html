@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects - Ekanem Emmanuel</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Page-specific styles -->
+    <style>
+        .nav-bar {
+            background-color: var(--navy);
+            padding: 1rem;
+            text-align: center;
+        }
+        .nav-bar a {
+            color: var(--white);
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+        .nav-bar a:hover, .nav-bar a.active { color: var(--mint); }
+
+        .project-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .project-card {
+            background: var(--white);
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border-left: 5px solid var(--mint);
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+        }
+
+        .project-header {
+            padding: 1.5rem;
+            background: linear-gradient(to right, var(--light-gray), var(--white));
+            border-bottom: 1px solid #eee;
+        }
+
+        .project-title { 
+            font-size: 1.3rem; 
+            color: var(--navy); 
+            margin-bottom: 0.5rem; 
+        }
+
+        /* Status Badges */
+        .status-badge {
+            display: inline-block;
+            padding: 0.2rem 0.8rem;
+            border-radius: 15px;
+            font-size: 0.75rem;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+        .status-completed { background: #c8e6c9; color: #2e7d32; }
+        .status-progress { background: #fff9c4; color: #f57f17; }
+
+        .project-body { padding: 1.5rem; }
+        .project-body p { margin-bottom: 1rem; color: #555; line-height: 1.6; }
+        
+        .tech-stack { 
+            display: flex; 
+            gap: 0.5rem; 
+            flex-wrap: wrap; 
+            margin-top: 1rem; 
+        }
+        .tech-tag {
+            background: var(--light-mint);
+            color: var(--navy);
+            padding: 0.3rem 0.8rem;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 600;
+        }
+
+        .back-link { 
+            display: inline-block; 
+            margin-top: 2rem; 
+            color: var(--navy); 
+            text-decoration: none; 
+            font-weight: bold;
+        }
+        .back-link:hover { color: var(--mint); }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <div class="nav-bar">
+        <a href="home.html">Home</a>
+        <a href="about.html">About Me</a>
+        <a href="courses.html">Courses</a>
+        <a href="projects.html" class="active">Projects</a>
+        <a href="contact.html">Contact</a>
+    </div>
+
+    <main style="max-width: 1000px; margin: 2rem auto; padding: 0 2rem;">
+        <h1 style="color: var(--navy); text-align: center; margin-bottom: 0.5rem;">My Projects</h1>
+        <p style="text-align: center; color: #666; max-width: 600px; margin: 0 auto;">
+            Practical applications of my coursework in UI/UX Design and Cybersecurity.
+        </p>
+
+        <div class="project-grid">
+            <!-- Project 1: This Assignment -->
+            <div class="project-card">
+                <div class="project-header">
+                    <h3 class="project-title">Personal Portfolio & Retail Store</h3>
+                    <span class="status-badge status-completed">Completed</span>
+                </div>
+                <div class="project-body">
+                    <p>A dual-website project for Net-Centric Computing. Includes a 5-page personal portfolio with a functional comment system and a demo electronics retail store.</p>
+                    
+                    <h4 style="color: var(--navy); margin-bottom: 0.5rem;">Key Features:</h4>
+                    <ul style="margin-left: 1.5rem; color: #555; line-height: 1.8;">
+                        <li>localStorage-based comment system</li>
+                        <li>Cross-site navigation</li>
+                        <li>Responsive Navy/Mint theme</li>
+                    </ul>
+
+                    <div class="tech-stack">
+                        <span class="tech-tag">HTML5</span>
+                        <span class="tech-tag">CSS3</span>
+                        <span class="tech-tag">JavaScript</span>
+                        <span class="tech-tag">GitHub Pages</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 2: UI/UX Case Study -->
+            <div class="project-card">
+                <div class="project-header">
+                    <h3 class="project-title">E-Commerce UI Redesign</h3>
+                    <span class="status-badge status-progress">In Progress</span>
+                </div>
+                <div class="project-body">
+                    <p>A UI/UX case study focused on improving the checkout flow for a local online retailer. Includes user research, wireframes, and high-fidelity prototypes.</p>
+                    
+                    <h4 style="color: var(--navy); margin-bottom: 0.5rem;">Key Deliverables:</h4>
+                    <ul style="margin-left: 1.5rem; color: #555; line-height: 1.8;">
+                        <li>User persona & journey map</li>
+                        <li>Low-fi wireframes (Figma)</li>
+                        <li>Interactive prototype</li>
+                        <li>Usability test report</li>
+                    </ul>
+
+                    <div class="tech-stack">
+                        <span class="tech-tag">Figma</span>
+                        <span class="tech-tag">User Research</span>
+                        <span class="tech-tag">Prototyping</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 3: Cybersecurity Lab -->
+            <div class="project-card">
+                <div class="project-header">
+                    <h3 class="project-title">Network Vulnerability Scanner</h3>
+                    <span class="status-badge status-progress">In Progress</span>
+                </div>
+                <div class="project-body">
+                    <p>A Python-based tool that scans local networks for common vulnerabilities (open ports, weak passwords) and generates a security report.</p>
+                    
+                    <h4 style="color: var(--navy); margin-bottom: 0.5rem;">Key Components:</h4>
+                    <ul style="margin-left: 1.5rem; color: #555; line-height: 1.8;">
+                        <li>Port scanning module</li>
+                        <li>Password strength checker</li>
+                        <li>PDF report generator</li>
+                        <li>Ethical hacking guidelines</li>
+                    </ul>
+
+                    <div class="tech-stack">
+                        <span class="tech-tag">Python</span>
+                        <span class="tech-tag">Networking</span>
+                        <span class="tech-tag">Security</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <a href="home.html" class="back-link">← Back to Home</a>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Ekanem Emmanuel Uwemedimo | AK22/PHS/CSC/032</p>
+    </footer>
+
+</body>
+</html>

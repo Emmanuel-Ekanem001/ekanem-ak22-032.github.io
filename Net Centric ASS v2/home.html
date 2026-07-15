@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - Ekanem Emmanuel Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Specific styles just for this page -->
+    <style>
+        .nav-bar {
+            background-color: var(--navy);
+            padding: 1rem;
+            text-align: center;
+        }
+        .nav-bar a {
+            color: var(--white);
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+        .nav-bar a:hover, .nav-bar a.active {
+            color: var(--mint);
+        }
+        .content-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+        .info-box {
+            background: var(--white);
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            border-left: 5px solid var(--mint);
+        }
+        .info-box h3 { color: var(--navy); margin-bottom: 1rem; }
+        .back-link { 
+            display: inline-block; 
+            margin-top: 2rem; 
+            color: var(--navy); 
+            text-decoration: none; 
+            font-weight: bold;
+        }
+        .back-link:hover { color: var(--mint); }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation Bar for Portfolio -->
+    <div class="nav-bar">
+        <a href="home.html" class="active">Home</a>
+        <a href="about.html">About Me</a>
+        <a href="courses.html">Courses</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html">Contact</a>
+    </div>
+
+    <main>
+        <header style="background: var(--white); color: var(--navy); padding: 2rem; border-radius: 10px; margin-bottom: 2rem;">
+            <h1>Portfolio Home</h1>
+            <p>Welcome to my academic showcase.</p>
+        </header>
+
+        <!-- Content Grid -->
+        <div class="content-grid">
+            <div class="info-box">
+                <h3> Student Profile</h3>
+                <p><strong>Name:</strong> Ekanem Emmanuel Uwemedimo</p>
+                <p><strong>Reg No:</strong> AK22/PHS/CSC/032</p>
+                <p><strong>Department:</strong> Computer Science</p>
+            </div>
+
+            <div class="info-box">
+                <h3>💻 Current Focus</h3>
+                <p>I am currently studying:</p>
+                <ul style="margin-left: 1.5rem; margin-top: 0.5rem;">
+                    <li>UI-UX Design</li>
+                    <li>Cyber Secuurity</li>
+                    <li>AI Automation</li>
+                </ul>
+            </div>
+
+            <div class="info-box">
+                <h3> Quick Links</h3>
+                <p>Explore other sections of my portfolio:</p>
+                <ul style="margin-left: 1.5rem; margin-top: 0.5rem;">
+                    <li><a href="about.html" style="color:var(--navy)">Learn about my background</a></li>
+                    <li><a href="courses.html" style="color:var(--navy)">View course details</a></li>
+                    <li><a href="projects.html" style="color:var(--navy)">See my coding projects</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <a href="index.html" class="back-link">← Back to Landing Page</a>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Ekanem Emmanuel Uwemedimo | AK22/PHS/CSC/032</p>
+    </footer>
+
+</body>
+</html>

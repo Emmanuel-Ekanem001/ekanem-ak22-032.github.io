@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Courses - Ekanem Emmanuel</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Page-specific styles -->
+    <style>
+        .nav-bar {
+            background-color: var(--navy);
+            padding: 1rem;
+            text-align: center;
+        }
+        .nav-bar a {
+            color: var(--white);
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+        .nav-bar a:hover, .nav-bar a.active { color: var(--mint); }
+
+        .course-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .course-card {
+            background: var(--white);
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border-top: 5px solid var(--mint);
+        }
+
+        .course-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 15px rgba(0,0,0,0.2);
+        }
+
+        .course-header {
+            background: linear-gradient(135deg, var(--navy) 0%, #283593 100%);
+            color: var(--white);
+            padding: 1.5rem;
+        }
+
+        .course-header h3 { font-size: 1.4rem; margin-bottom: 0.3rem; }
+        .course-code { 
+            display: inline-block; 
+            background: var(--mint); 
+            color: var(--navy); 
+            padding: 0.2rem 0.6rem; 
+            border-radius: 15px; 
+            font-size: 0.8rem; 
+            font-weight: bold;
+        }
+
+        .course-body { padding: 1.5rem; }
+        .course-body p { margin-bottom: 1rem; color: #555; }
+        
+        .topic-list { list-style: none; margin-top: 1rem; }
+        .topic-list li {
+            padding: 0.5rem 0;
+            border-bottom: 1px solid #eee;
+            position: relative;
+            padding-left: 1.5rem;
+        }
+        
+        /* Custom bullet using mint color */
+        .topic-list li::before {
+            content: '▸';
+            position: absolute;
+            left: 0;
+            color: var(--mint);
+            font-weight: bold;
+        }
+
+        .back-link { 
+            display: inline-block; 
+            margin-top: 2rem; 
+            color: var(--navy); 
+            text-decoration: none; 
+            font-weight: bold;
+        }
+        .back-link:hover { color: var(--mint); }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <div class="nav-bar">
+        <a href="home.html">Home</a>
+        <a href="about.html">About Me</a>
+        <a href="courses.html" class="active">Courses</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html">Contact</a>
+    </div>
+
+    <main style="max-width: 1000px; margin: 2rem auto; padding: 0 2rem;">
+        <h1 style="color: var(--navy); text-align: center; margin-bottom: 0.5rem;">My Current Courses</h1>
+        <p style="text-align: center; color: #666; max-width: 600px; margin: 0 auto;">
+            These are the core courses I've studied and still studying and Improving.
+        </p>
+
+        <div class="course-grid">
+            <!-- Course 1: UI/UX Design -->
+            <div class="course-card">
+                <div class="course-header">
+                    <h3>UI/UX Design</h3>
+                </div>
+                <div class="course-body">
+                    <p>This course focuses on creating user-centered digital experiences through research, prototyping, and visual design principles.</p>
+                    
+                    <h4 style="color: var(--navy); margin-bottom: 0.5rem;">Key Topics:</h4>
+                    <ul class="topic-list">
+                        <li>User Research & Personas</li>
+                        <li>Wireframing & Prototyping</li>
+                        <li>Visual Hierarchy & Typography</li>
+                        <li>Usability Testing</li>
+                        <li>Design Systems & Components</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Course 2: Cybersecurity -->
+            <div class="course-card">
+                <div class="course-header">
+                    <h3>Cybersecurity</h3>
+                </div>
+                <div class="course-body">
+                    <p>Explores the principles of securing digital systems, networks, and data against threats, vulnerabilities, and attacks.</p>
+                    
+                    <h4 style="color: var(--navy); margin-bottom: 0.5rem;">Key Topics:</h4>
+                    <ul class="topic-list">
+                        <li>Network Security Fundamentals</li>
+                        <li>Cryptography & Encryption</li>
+                        <li>Threat Modeling & Risk Assessment</li>
+                        <li>Web Application Security</li>
+                        <li>Incident Response & Forensics</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <a href="home.html" class="back-link">← Back to Home</a>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Ekanem Emmanuel Uwemedimo | AK22/PHS/CSC/032</p>
+    </footer>
+
+</body>
+</html>
